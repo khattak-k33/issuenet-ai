@@ -1,0 +1,1 @@
+export default function Stat({title,value,sub,accent='text-white'}){return <div className="glass rounded-2xl p-5"><p className="text-[11px] text-gray-400 font-black uppercase tracking-wider">{title}</p><h3 className={`text-3xl font-black mt-2 ${accent}`}>{value}</h3><p className="text-[11px] text-gray-500 mt-1">{sub||'Live data active'}</p></div>}

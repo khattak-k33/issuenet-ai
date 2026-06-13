@@ -1,0 +1,3 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@tailwind base;@tailwind components;@tailwind utilities;
+body{margin:0;background:#060913;color:#F3F4F6;font-family:Inter,system-ui,sans-serif}.glass{background:#0B111E;border:1px solid rgba(148,163,184,.18)}.soft{background:#131B2E;border:1px solid rgba(148,163,184,.14)}.grad{background:linear-gradient(135deg,#3B82F6,#06B6D4,#8B5CF6);-webkit-background-clip:text;-webkit-text-fill-color:transparent}.leaflet-container{background:#060913}.custom-scrollbar::-webkit-scrollbar{width:6px}.custom-scrollbar::-webkit-scrollbar-thumb{background:#1E293B;border-radius:10px}
